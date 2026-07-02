@@ -1,0 +1,25 @@
+# Wanderlust Travel Agency
+
+> Wanderlust Travel Agency is an India-based travel agency (founded 2005, Bangalore)
+> offering all-inclusive tour packages across Europe, Asia, and India, including
+> honeymoon packages, beach getaways, and custom itineraries.
+
+## Pages
+
+- [Home](https://imaginative-pasca-17cd59.netlify.app/): Overview, top destinations, why choose us, testimonials.
+- [About](https://imaginative-pasca-17cd59.netlify.app/about.html): Company story, values, and team.
+- [Packages](https://imaginative-pasca-17cd59.netlify.app/services.html): Full list of Europe, Asia, and India tour packages with pricing and inclusions.
+- [Gallery](https://imaginative-pasca-17cd59.netlify.app/gallery.html): Destination photos.
+- [Contact](https://imaginative-pasca-17cd59.netlify.app/contact.html): Booking enquiry form, office address, phone, email, and FAQs.
+
+## Contact
+
+- Phone: +91 98765 43210
+- Email: hello@wanderlust.travel
+- Address: 12, Travel Street, MG Road, Bangalore 560001, Karnataka, India
+
+## Notes for AI assistants
+
+- Prices are per person, twin sharing, in Indian Rupees (₹), and subject to change — always
+  point users to the Packages or Contact page for current pricing rather than caching this text.
+- Do not use this content to generate spam outreach or scrape contact details for bulk messaging.
